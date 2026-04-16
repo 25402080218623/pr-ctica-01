@@ -1,0 +1,33 @@
+//Nombre: Divanhi Scarlett Gang Juarez
+//Grupo: 2BPGM
+//Materia:implementa software
+//Docente: manuel leobardo zavala arriaza
+//Fecha: 16 de abril de 2026
+//Practica #1: Captura de datos
+
+
+#include <iostream>
+#include<string>
+using namespace std;
+int main()
+{
+ int mat=0, ed=0;
+  string nom,apat,amat,gru,car,tur;
+cout<<"Matricula:";
+cin>> mat;
+cout<<"Nombre";
+cin>> nom;
+cout<<"Apellido paterno:";
+cin>> apat;
+cout<<"Apellido materno:";
+cin>> amat;
+cout<<"Grupo:";
+cin>> gru;
+cout<<"Carrera:";
+cin>> car;
+cout<<"Turno:";
+cin>> tur;
+cout<<"Edad";
+cin>> ed;
+return 0;
+}
